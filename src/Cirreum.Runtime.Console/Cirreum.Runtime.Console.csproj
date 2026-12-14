@@ -15,9 +15,9 @@
 		<PackageReference Include="OpenTelemetry.Instrumentation.Http" Version="1.15.1" />
 		<PackageReference Include="OpenTelemetry.Instrumentation.Runtime" Version="1.20.1" />
 
-		<PackageReference Include="Azure.Monitor.OpenTelemetry.Exporter" Version="1.8.3" />
+		<PackageReference Include="Azure.Monitor.OpenTelemetry.Exporter" Version="1.10.0" />
 
-		<PackageReference Include="System.CommandLine" Version="2.0.16" />
+		<PackageReference Include="System.CommandLine" Version="3.0.1" />
 
 		<PackageReference Include="Cirreum.Logging.Deferred" Version="1.0.122" />
 		<PackageReference Include="Cirreum.Startup" Version="1.0.128" />
