@@ -1,0 +1,12 @@
+<Project>
+
+	<!-- Global usings for the consuming application. They take effect when the application has ImplicitUsings enabled. -->
+	<ItemGroup>
+		<Using Include="Cirreum.Runtime" />
+		<Using Include="Microsoft.Extensions.Configuration" />
+		<Using Include="Microsoft.Extensions.DependencyInjection" />
+		<Using Include="Microsoft.Extensions.Hosting" />
+		<Using Include="Microsoft.Extensions.Logging" />
+	</ItemGroup>
+
+</Project>

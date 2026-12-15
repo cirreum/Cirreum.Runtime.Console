@@ -12,6 +12,14 @@ guides linked at the bottom of each entry.
 
 ## [Unreleased]
 
+### Added
+
+- The package adds global usings to the consuming application for `Cirreum.Runtime`,
+  `Microsoft.Extensions.Configuration`, `Microsoft.Extensions.DependencyInjection`,
+  `Microsoft.Extensions.Hosting` and `Microsoft.Extensions.Logging`, so `Program.cs` needs no `using` for
+  `DomainApplication`, the builder or its extension methods. They take effect when the application
+  has `ImplicitUsings` enabled.
+
 ## [1.0.0] - 2026-12-14
 
 ### Added

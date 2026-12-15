@@ -47,4 +47,8 @@
 		<InternalsVisibleTo Include="Cirreum.Runtime.Console.Tests" />
 	</ItemGroup>
 
+	<ItemGroup>
+		<None Include="..\..\build\Cirreum.Runtime.Console.props" Pack="true" PackagePath="buildTransitive/Cirreum.Runtime.Console.props" Visible="false" />
+	</ItemGroup>
+
 </Project>

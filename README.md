@@ -22,6 +22,8 @@
 
 ## Usage
 
+The package adds global usings for `Cirreum.Runtime` and the `Microsoft.Extensions` configuration, dependency injection, hosting and logging namespaces, so `Program.cs` needs no `using` for the builder. They apply when the project has `ImplicitUsings` enabled.
+
 ### Run until stopped
 
 For a job host or daemon built from hosted services.
@@ -98,11 +100,9 @@ app.MapCommand<PurgeTenant>("purge-tenant").WithRoles("app:system");
 
 ### Runtime Extensions
 
-Persistence, storage, secrets, messaging and communications register on this builder as they do on the server's. Their extension methods are in the `Microsoft.AspNetCore.Hosting` namespace, which a console project has to import:
+Persistence, storage, secrets, messaging and communications register on this builder as they do on the server's. Their extension methods are in the `Cirreum.Runtime` namespace, the same one `DomainApplication` is in:
 
 ```csharp
-using Microsoft.AspNetCore.Hosting;
-
 builder.AddPersistence();
 ```
 
